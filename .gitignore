@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.*
+!.env.example
+android/
+ios/
+*.tsbuildinfo
+expo-env.d.ts
+npm-debug.log*
